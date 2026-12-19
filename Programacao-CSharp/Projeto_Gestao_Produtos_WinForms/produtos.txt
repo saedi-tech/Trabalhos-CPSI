@@ -1,0 +1,5 @@
+15*Monitor LG*20*125,00*23
+16*Teclado Logitech*12*28,50*23
+17*Rato HP*30*15,90*23
+18*Manual de Programação*8*14,75*6
+19*Impressora Epson*4*169,90*23

@@ -1,0 +1,27 @@
+﻿1*Espanha
+2*França
+3*Itália
+4*Portugal
+5*Reino Unido
+6*Alemanha
+7*Eslovénia
+8*Paises Baixos
+9*Suécia
+10*Dinamarca
+11*Suíça
+12*Irlanda
+13*Escócia
+14*Bélgica
+15*Russia
+16*Austria
+17*Grécia
+18*Luxemburgo
+19*Argentina
+20*Chile
+21*China
+22*Japão
+23*Coreia do Sul
+24*Uruguai
+25*Gana
+26*Paraguai
+27*México

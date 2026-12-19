@@ -1,0 +1,74 @@
+﻿1;Berlim;Alemanha;3613495;891,7
+2;Munique;Alemanha;1456039;310,7
+3;Frankfurt;Alemanha;746878;248,3
+4;Hamburgo;Alemanha;1830584;755,3
+5;Nuremberga;Alemanha;515201;186,4
+6;Viena;Austria;1504100;414,9
+7;Salzburgo;Austria;145800;65,7
+8;Linz;Austria;184400;95,98
+9;Graz;Austria;216100;127,6
+10;Bruxelas;Bélgica;1208542;161,4
+11;Bruges;Bélgica;118325;138
+12;Antuérpia;Bélgica;525935;204,5
+13;Liège;Bélgica;197327;69,4
+14;Copenhaga;Dinamarca;1084885;88,25
+15;Odense;Dinamarca;152060;304,3
+16;Arhus;Dinamarca;228674;91
+17;Aalborg;Dinamarca;100617;139
+18;Liubliana;Eslovénia;272220;163,8
+19;Maribor;Eslovénia;95171;147,5
+20;Piran;Eslovénia;3733;44,6
+21;Madrid;Espanha;3223334;607
+22;Barcelona;Espanha;1620343;101,4
+23;Sevilha;Espanha;688711;140,8
+24;Valência;Espanha;791413;134,65
+25;Bilbau;Espanha;345821;41,6
+26;Granada;Espanha;232208;88
+27;Paris;França;2181371;105,4
+28;Marselha;França;839043;240,62
+29;Lyon;França;472305;47,95
+30;Nice;França;347060;71,92
+31;Estrasburgo;França;272975;78,27
+32;Toulouse;França;437715;118,3
+33;Atenas;Grécia;749137;412
+34;Tessalónica;Grécia;345290;19,31
+35;Iráklio;Grécia;47006;245,1
+36;Dublin;Irlanda;1004614;115
+37;Cork;Irlanda;119143;187
+38;Roma;Itália;2828692;568
+39;Milão;Itália;1331210;181,8
+40;Veneza;Itália;270947;245,6
+41;Florença;Itália;371282;102,4
+42;Bolonha;Itália;380181;140,9
+43;Verona;Itália;125650;206,6
+44;Nápoles;Itália;962713;117
+45;Génova;Itália;608006;243
+46;Amsterdão;Paises Baixos;2788276;219,3
+47;Haia;Paises Baixos;850373;98,12
+48;Roterdão;Paises Baixos;1854645;325,8
+49;Lisboa;Portugal;504718;100
+50;Porto;Portugal;214349;41,42
+51;Braga;Portugal;136885;54
+52;Coimbra;Portugal;105842;39,25
+53;Ponta Delgada;Portugal;46102;23,7
+54;Funchal;Portugal;111541;29,1
+55;Évora;Portugal;56596;18,9
+56;Beja;Portugal;35854;15,7
+57;Londres;Reino Unido;7744942;980,2
+58;Machester;Reino Unido;396332;346,8
+59;Liverpool;Reino Unido;452773;187,5
+60;Cambridge;Reino Unido;123900;34,6
+61;Oxford;Reino Unido;154600;23,6
+62;Moscovo;Russia;11920000;1280,95
+63;São Petersburgo;Russia;4991000;762,8
+64;Kazan;Russia;1169000;245,8
+65;Vladivostok;Russia;598927;120
+66;Estocolmo;Suécia;975904;45,6
+67;Gotemburgo;Suécia;579281;25,8
+68;Malmo;Suécia;316588;26,75
+69;Zurique;Suíça;402762;56,8
+70;Genebra;Suíça;499480;79
+71;Basileia;Suíça;171017;24,3
+72;Montreux;Suíça;24520;12,78
+73;Berna;Suíça;1035000;359,8
+74;Salamanca;Espanha;1145643;245,6

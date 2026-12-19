@@ -4,46 +4,56 @@
 
 ## Português
 
-Coleção de exercícios de desenvolvimento web realizados no âmbito de CPSI, com exemplos de HTML, CSS e Bootstrap.
+Coleção de trabalhos académicos de desenvolvimento web e programação em C# realizados no âmbito de CPSI.
 
-### Estrutura
+### Estrutura do repositório
 
 | Pasta | Conteúdo |
 | --- | --- |
-| [bootstrap_01](./bootstrap_01/) | Exemplos introdutórios de Bootstrap. |
-| [bootstrap_02](./bootstrap_02/) | Página sobre tecnologias com uma grelha responsiva em Bootstrap. |
-| [bootstrap_aldeias](./bootstrap_aldeias/) | Páginas sobre aldeias históricas, com imagens e textos. |
-| [css_exe01_aldeias](./css_exe01_aldeias/) | Exercício sobre aldeias históricas com formatação CSS. |
-| [RC](./RC/) | Exercícios de HTML sobre listas, tabelas, formulários, divs e iframes. |
+| [HTML-CSS](./HTML-CSS/) | Exercícios de HTML, CSS e Bootstrap, incluindo páginas sobre tecnologias e aldeias históricas. |
+| [Programacao-CSharp](./Programacao-CSharp/) | Projetos de C# com exercícios de consola, programação orientada a objetos, Windows Forms e ASP.NET. |
 
-### Como abrir
+### Trabalhos de HTML e CSS
 
-1. No GitHub, seleciona **Code → Download ZIP** e extrai o ficheiro.
-2. Abre a pasta do exercício e clica duas vezes num ficheiro HTML para o visualizar no navegador.
-3. Mantém as imagens e os ficheiros CSS nas respetivas pastas para que os caminhos relativos funcionem.
+- [bootstrap_01](./HTML-CSS/bootstrap_01/) — Exemplos introdutórios de Bootstrap.
+- [bootstrap_02](./HTML-CSS/bootstrap_02/) — Página sobre tecnologias com grelha responsiva.
+- [bootstrap_aldeias](./HTML-CSS/bootstrap_aldeias/) — Páginas sobre aldeias históricas.
+- [css_exe01_aldeias](./HTML-CSS/css_exe01_aldeias/) — Exercício de aldeias históricas com CSS.
+- [RC](./HTML-CSS/RC/) — Exercícios de listas, tabelas, formulários, divs e iframes.
 
-Os exemplos Bootstrap que utilizam a CDN precisam de ligação à Internet para carregar os recursos externos.
+### Como abrir os trabalhos
+
+1. Seleciona **Code → Download ZIP** no GitHub e extrai o arquivo.
+2. Para os exercícios web, abre um ficheiro HTML no navegador. Mantém as imagens e os ficheiros CSS nas respetivas pastas.
+3. Para os projetos C#, abre o ficheiro `.sln` ou `.csproj` no Visual Studio com os componentes .NET necessários.
+
+Os exemplos Bootstrap que utilizam uma CDN precisam de ligação à Internet para carregar os recursos externos.
 
 ---
 
 ## English
 
-A collection of CPSI web development exercises featuring HTML, CSS and Bootstrap examples.
+A collection of academic web development and C# programming coursework completed for CPSI.
 
-### Folder structure
+### Repository structure
 
 | Folder | Contents |
 | --- | --- |
-| [bootstrap_01](./bootstrap_01/) | Introductory Bootstrap examples. |
-| [bootstrap_02](./bootstrap_02/) | A technology page using the responsive Bootstrap grid. |
-| [bootstrap_aldeias](./bootstrap_aldeias/) | Pages about historic villages, with images and text. |
-| [css_exe01_aldeias](./css_exe01_aldeias/) | A historic villages exercise styled with CSS. |
-| [RC](./RC/) | HTML exercises covering lists, tables, forms, divs and iframes. |
+| [HTML-CSS](./HTML-CSS/) | HTML, CSS and Bootstrap exercises, including technology and historic village pages. |
+| [Programacao-CSharp](./Programacao-CSharp/) | C# projects covering console programming, object-oriented programming, Windows Forms and ASP.NET. |
+
+### HTML and CSS coursework
+
+- [bootstrap_01](./HTML-CSS/bootstrap_01/) — Introductory Bootstrap examples.
+- [bootstrap_02](./HTML-CSS/bootstrap_02/) — A technology page with a responsive grid.
+- [bootstrap_aldeias](./HTML-CSS/bootstrap_aldeias/) — Historic village pages.
+- [css_exe01_aldeias](./HTML-CSS/css_exe01_aldeias/) — A historic village exercise styled with CSS.
+- [RC](./HTML-CSS/RC/) — Exercises on lists, tables, forms, divs and iframes.
 
 ### Getting started
 
-1. On GitHub, select **Code → Download ZIP** and extract the archive.
-2. Open an exercise folder and double-click an HTML file to view it in your browser.
-3. Keep images and CSS files in their original folders so relative paths continue to work.
+1. Select **Code → Download ZIP** on GitHub and extract the archive.
+2. For web exercises, open an HTML file in your browser. Keep images and CSS files in their original folders.
+3. For C# projects, open the `.sln` or `.csproj` file in Visual Studio with the required .NET components.
 
 Bootstrap examples that use a CDN require an internet connection to load external resources.

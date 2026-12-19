@@ -1,0 +1,40 @@
+<html>
+
+<head>
+    <title>Dados de Contacto</title>   
+</head>
+
+<body>
+    <h1 style="font-family: 'Roboto', sans-serif;">Dados de Contacto</h1>
+    <form style="border: 1px solid black; padding: 20px; width: 400px;">
+        <label for="name">Nome</label>
+        <input type="text" id="name" name="name" placeholder="Introduza o seu nome" required />
+        <br><br>
+        <hr />
+
+        <label for="morada">Morada:</label>
+        <input type="text" id="morada" name="morada" placeholder="Introduza a sua morada" required />
+        <br><br>
+        <hr />
+
+        <label for="código postal">Código Postal:</label>
+        <input type="text" id="código postal" name="código postal" placeholder="Introduza o seu código postal" pattern=" [ 1- 9][0 - 9]{3} - [0 - 9]{3 } "
+            required />
+        <br><br>
+        <hr />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Introduza o seu email" required />
+        <br><br>
+        <hr />
+
+        <label for="telemóvel">Telemóvel:</label>
+        <input type="tel" id="telemóvel" name="telemóvel" placeholder="Introduza o seu telemóvel" pattern=" 9[1236 ][0 - 9]{7 } " required />
+        <br><br>
+        <hr />
+        
+        <input type="submit" value="Enviar">
+
+    </form>
+
+</html>

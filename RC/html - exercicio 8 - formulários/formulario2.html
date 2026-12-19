@@ -1,0 +1,75 @@
+<html>
+
+<head>
+    <title>Dados de Contacto</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body {
+            font-family: 'Google Sans', sans-serif;
+            background-color: #3283b9;
+        }
+        form {
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 50px auto;
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="font-family: 'Roboto', sans-serif; font-weight: bold; text-align: center; top: 6px; color: #020202;">Dados de Contacto</h1>
+    <form>
+       <!-- Box nome -->
+        <label for="name">Nome</label>
+        <input type="text" id="name" name="name" placeholder="Introduza o seu nome" required />
+        <br><br>
+        <hr />
+
+        <!-- Box data de nascimento -->
+        <label for="nascimento">Data de Nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" required />
+        <br><br>
+        <hr />
+        <!-- Box morada -->
+        <label for="morada">Morada:</label>
+        <input type="text" id="morada" name="morada" placeholder="Introduza a sua morada" required />
+        <br><br>
+        <hr />
+        <!-- Box código postal -->
+        <label for="código postal">Código Postal:</label>
+        <input type="text" id="código postal" name="código postal" placeholder="1234-567"
+            pattern=" [ 1- 9][0 - 9]{3} - [0 - 9]{3 } " required />
+        <br><br>
+        <hr />
+        <!-- Box email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Introduza o seu email" required />
+        <br><br>
+        <hr />
+
+        <!-- Box telemóvel -->
+        <label for="telemóvel">Telemóvel:</label>
+        <input type="tel" id="telemóvel" name="telemóvel" placeholder="9..."
+            pattern=" 9[1236 ][0 - 9]{7 } " required />
+        <br><br>
+        <hr />
+        <!-- Box telefone fixo -->
+        <label for="telefone">Telefone fixo:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="2..."
+            pattern=" 2[0 - 9]{8} " required />
+        <br><br>
+        <hr />
+        <!-- Box observações -->
+        <label for="observações">Observações:</label>
+        <textarea style="width: 100%; height: 100px;" id="observações" name="observações" placeholder="Máximo de 1000 caracteres" maxlength="1000" required></textarea>
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+</body>
+
+</html>

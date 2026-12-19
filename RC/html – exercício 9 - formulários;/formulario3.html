@@ -1,0 +1,104 @@
+<html>
+
+<head>
+    <title>Formulário 3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #41c3cc;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            border: 1px solid black;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        select,
+        input[type="url"],
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type="submit"] input[type="reset"] {
+            background-color: #45a049;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Inscrição numa atividade</h1>
+    <form style="border: 1px solid black; padding: 10px; align-items: center;">
+        Nome completo: <input type="text" id="nome" name="nome" placeholder="Nome completo" required><br><br>
+        <hr />
+
+        Email: <input type="email" id="email" name="email" placeholder="email@exemplo.pt" required><br><br>
+        <hr />
+
+        Data de nascimento: <input type="date" id="data_nascimento" name="data_nascimento" required><br><br>
+        <hr />
+
+        Idade: <input type="number" id="idade" name="idade" max="99" min="16" required><br><br>
+        <hr />
+
+        Área de interesse: <select id="area_interesse" name="area_interesse" required>
+            <option value="">Selecione uma opção</option>
+            <option value="programacao">Programação</option>
+            <option value="redes">Redes de computadores</option>
+            <option value="esporte">Multimédia</option>
+        </select><br><br>
+        <hr />
+
+        Horário preferido: <input type="radio" id="horario" name="horario" value="manha" required> Manhã
+        <input type="radio" id="horario" name="horario" value="tarde" required> Tarde
+        <input type="radio" id="horario" name="horario" value="noite" required> Noite<br><br>
+        <hr />
+
+        Equipamento necessário: <input type="checkbox" id="equipamento" name="equipamento" value="portatil"> Portátil
+        <input type="checkbox" id="equipamento" name="equipamento" value="tablet"> Tablet
+        <input type="checkbox" id="equipamento" name="equipamento" value="desktop"> Desktop<br><br>
+        <hr />
+        <!-- Página pessoal -->
+        Página pessoal: <input type="url" id="pagina_pessoal" name="pagina_pessoal"
+            placeholder="https://www.exemplo.pt"><br><br>
+        <hr />
+        <!-- Comprovativo em PDF -->
+        Comprovativo(PDF): <input type="file" id="comprovativo" name="comprovativo" accept=".pdf"><br><br>
+        <hr />
+        <!-- Autorização -->
+        Autorização: <input type="checkbox" id="autorizacao" name="autorizacao" required> Aceito as condições de
+        inscrição<br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+
+</html>
